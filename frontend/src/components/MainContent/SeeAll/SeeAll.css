@@ -1,0 +1,95 @@
+/* MAIN */
+.seeAll_ct{
+    min-height: calc(100vh - 62px);
+    width: 100%;
+
+    background: rgb(250,250,250);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding-top: 70px; /* 🔥 FIX */
+}
+
+/* WRAPPER */
+.seeAll_wrapper{
+    width: 600px;
+    max-width: 95vw;
+}
+
+/* TITLE */
+.seeAll_title{
+    margin: 10px 0;
+}
+
+/* LIST */
+.seeAll_list{
+    background: white;
+    border: 1px solid rgb(219,219,219);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 6px;
+}
+
+/* USER */
+.seeAll_user{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+/* TEXT */
+.seeAll_text{
+    display: flex;
+    flex-direction: column;
+}
+
+.seeAll_username{
+    font-weight: 600;
+}
+
+.seeAll_mutual{
+    font-size: 0.8rem;
+    color: gray;
+}
+
+/* BUTTON */
+.seeAll_btn{
+    border-radius: 6px;
+    padding: 6px 14px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+}
+
+/* FOLLOW */
+.seeAll_btn.follow{
+    background: #0095f6;
+    color: white;
+}
+
+/* FOLLOWING */
+.seeAll_btn.following{
+    background: transparent;
+    border: 1px solid #ddd;
+    color: black;
+}
+
+/* HOVER */
+.seeAll_btn:hover{
+    opacity: 0.85;
+}
+
+/* MOBILE */
+@media (max-width: 768px){
+    .seeAll_wrapper{
+        width: 95vw;
+    }
+}

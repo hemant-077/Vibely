@@ -1,0 +1,243 @@
+/* ===== NAVBAR ===== */
+.navbar{
+    height: 62px;
+    width: 100%;
+
+    position: fixed;
+    top: 0;
+
+    display: flex;
+    align-items: center;
+
+    /* 🔥 SOFT BACKGROUND COMBO */
+    background: linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #fafafa 100%
+    );
+
+    /* 🔥 GLASS EFFECT */
+    backdrop-filter: blur(6px);
+
+    /* 🔥 INSTAGRAM GRADIENT BORDER */
+    border-bottom: 1px solid transparent;
+    background-image: linear-gradient(#fff, #fff),
+        linear-gradient(90deg, #f58529, #dd2a7b, #8134af, #515bd4);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+
+    z-index: 100;
+}
+
+/* ===== LEFT SECTION ===== */
+.select{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding-left: 20px;
+    position: relative;
+}
+
+/* LOGO */
+.navbar_logo{
+    height: 35px;
+    object-fit: contain;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.navbar_logo:hover{
+    opacity: 0.85;
+    filter: drop-shadow(0 0 4px rgba(221,42,123,0.4));
+}
+
+/* DROPDOWN BUTTON */
+.selectButton{
+    font-size: 0.9rem;
+    color: #333;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.selectButton:hover{
+    transform: rotate(180deg);
+}
+
+/* DROPDOWN */
+.navBar_selectBar{
+    position: absolute;
+    top: 55px;
+    left: 0;
+    z-index: 10;
+}
+
+/* ===== SEARCH ===== */
+.navBar_search{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* FULL INPUT */
+.navBar_inputFull{
+    border: none;
+    background-color: #efefef;
+    width: 260px;
+    padding: 8px 12px;
+    height: 36px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    transition: 0.2s;
+}
+
+/* SPLIT INPUT */
+.navBar_input{
+    border: none;
+    background-color: #efefef;
+    width: 220px;
+    padding: 8px 12px;
+    height: 36px;
+    border-radius: 8px 0 0 8px;
+    font-size: 0.9rem;
+}
+
+/* DELETE BOX */
+.navBar_inputText{
+    background: #efefef;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    border-radius: 0 8px 8px 0;
+    padding-right: 6px;
+}
+
+.navBar_inputDelete{
+    color: #8e8e8e;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+
+/* FOCUS (🔥 Insta highlight) */
+input:focus{
+    outline: none;
+    background: #fff;
+    box-shadow: 0 0 0 1px #dd2a7b inset;
+}
+
+/* SEARCH DROPDOWN FIX */
+.navBar_search > div{
+    position: absolute;
+    top: 45px;
+    width: 100%;
+}
+
+/* ===== RIGHT ICONS ===== */
+.navBar_avatar{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    gap: 20px;
+    padding-right: 20px;
+
+    font-size: 1.4rem;
+    min-width: 250px;
+}
+
+/* ICON */
+.navBar_Click{
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* HOVER */
+.navBar_Click:hover{
+    transform: scale(1.1);
+    color: #dd2a7b;
+}
+
+/* CLICK */
+.navBar_Click:active{
+    transform: scale(0.95);
+}
+
+/* ACTIVE ICON (🔥 gradient text) */
+.navBar_Click.active{
+    background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* ===== AVATAR ===== */
+.navBar_avatar .MuiAvatar-root{
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* gradient ring hover */
+.navBar_avatar .MuiAvatar-root:hover{
+    padding: 2px;
+    background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af);
+}
+
+/* ===== GENERAL ===== */
+.navBar_inputText:hover{
+    cursor: pointer;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 650px){
+    .navBar_search{
+        display: none;
+    }
+
+    .navBar_avatar{
+        gap: 15px;
+    }
+}
+/* ===== NOTIFICATION WRAPPER ===== */
+.navBar_iconWrapper{
+    position: relative;
+}
+
+/* 🔴 RED DOT */
+.navBar_badge{
+    position: absolute;
+    top: -3px;
+    right: -3px;
+
+    width: 10px;
+    height: 10px;
+
+    background: #ed4956;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+/* 🔢 COUNT BADGE */
+.navBar_badge_count{
+    position: absolute;
+    top: -6px;
+    right: -8px;
+
+    min-width: 18px;
+    height: 18px;
+
+    padding: 0 5px;
+
+    background: #ed4956;
+    color: white;
+
+    font-size: 0.7rem;
+    font-weight: 600;
+
+    border-radius: 999px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 2px solid white;
+}

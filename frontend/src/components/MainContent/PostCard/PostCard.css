@@ -1,0 +1,139 @@
+/* ===== CARD ===== */
+.postCard_container{
+    width: 100%;
+    max-width: 470px;
+    margin: 20px auto;
+
+    background: white;
+    border: 1px solid #dbdbdb;
+    border-radius: 8px;
+
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto;
+}
+
+/* ===== HEADER ===== */
+.postCard_header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 10px 14px;
+}
+
+.postCard_user{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.postCard_userInfo{
+    display: flex;
+    flex-direction: column;
+}
+
+.postCard_username{
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.postCard_location{
+    font-size: 0.75rem;
+    color: #8e8e8e;
+}
+
+.postCard_more{
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+/* ===== IMAGE (🔥 MOST IMPORTANT) ===== */
+.postCard_image{
+    width: 100%;
+    aspect-ratio: 1 / 1;   /* Vibely square */
+    object-fit: cover;
+    display: block;
+}
+
+/* ===== ACTIONS ===== */
+.postCard_actions{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 14px;
+}
+
+.postCard_leftIcons{
+    display: flex;
+    gap: 15px;
+}
+
+.postCard_actions svg{
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* LIKE COLOR */
+.liked{
+    color: red;
+}
+
+/* ===== LIKES ===== */
+.postCard_likes{
+    padding: 0 14px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* ===== COMMENTS ===== */
+.postCard_comments{
+    padding: 4px 14px;
+    font-size: 0.9rem;
+}
+
+.view_all_comments{
+    color: #8e8e8e;
+    cursor: pointer;
+    margin-bottom: 4px;
+}
+
+/* ===== DATE ===== */
+.postCard_date{
+    padding: 6px 14px;
+    font-size: 0.7rem;
+    color: #8e8e8e;
+    text-transform: uppercase;
+}
+
+/* ===== COMMENT INPUT ===== */
+.postCard_comment{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    border-top: 1px solid #efefef;
+    padding: 10px 14px;
+}
+
+.postCard_comment input{
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 0.9rem;
+}
+
+.postCard_comment button{
+    border: none;
+    background: transparent;
+    color: #0095f6;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.postCard_comment button:disabled{
+    color: #b2dffc;
+}
+
+/* ===== LOADER ===== */
+.postCard_loader{
+    text-align: center;
+    padding: 20px;
+}

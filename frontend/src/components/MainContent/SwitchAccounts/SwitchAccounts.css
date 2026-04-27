@@ -1,0 +1,118 @@
+/* OVERLAY */
+.sa_ct {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(6px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 999;
+}
+
+/* BOX */
+.sa_box {
+    width: 380px;
+    max-width: 90vw;
+
+    background: #ffffff;
+    border-radius: 16px;
+
+    padding: 30px 25px;
+    position: relative;
+
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+    animation: popup 0.3s ease;
+}
+
+@keyframes popup {
+    from {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* CLOSE BUTTON */
+.sa_cross {
+    position: absolute;
+    right: 15px;
+    top: 12px;
+    font-size: 1.6rem;
+    cursor: pointer;
+    color: #555;
+    transition: 0.2s;
+}
+.sa_cross:hover {
+    color: black;
+    transform: scale(1.2);
+}
+
+/* LOGO */
+.sa_img img {
+    width: 120px;
+    margin-bottom: 20px;
+}
+
+/* INPUT spacing */
+.sa_box_3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+/* CHECKBOX */
+.sa_checkbox {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    font-size: 0.85rem;
+    color: #555;
+}
+
+/* LOGIN BUTTON */
+#loginButton {
+    width: 100%;
+    padding: 8px;
+    font-weight: 600;
+    border-radius: 8px !important;
+    text-transform: none !important;
+    background: linear-gradient(45deg, #0095f6, #1877f2) !important;
+    box-shadow: none !important;
+}
+#loginButton:hover {
+    background: linear-gradient(45deg, #007ad9, #0f5ec9) !important;
+}
+
+/* ERROR */
+.err_msg {
+    color: #e53935;
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+/* FORGOT PASSWORD */
+.sa_forgot {
+    font-size: 0.8rem;
+    color: #00376b;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.sa_forgot:hover {
+    text-decoration: underline;
+}
+
+/* INPUT FOCUS IMPROVEMENT */
+input {
+    border-radius: 8px !important;
+}
